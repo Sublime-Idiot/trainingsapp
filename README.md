@@ -1,6 +1,6 @@
-# Trainingsapp A & B
+# Trainingsapp A, B & C
 
-Web-app voor bovenlichaamtraining A en B: supersets om en om, afvinken per oefening en een instelbare rusttimer. Installeerbaar op Android via Chrome en offline te gebruiken.
+Web-app voor bovenlichaamtraining A, B en C (op volgorde): supersets om en om, per set herhalingen en gewicht loggen, een logboek met export en een instelbare rusttimer. Installeerbaar op Android via Chrome en offline te gebruiken.
 
 ## Bestanden
 
@@ -45,4 +45,8 @@ Dubbelklikken op `index.html` is niet genoeg: de service worker werkt alleen via
 
 ## Schema aanpassen
 
-Oefeningen staan in `index.html` in het blok `EX` (naam, sets, herhalingen, aanwijzing). De volgorde van de supersets staat in `PLAN`.
+Oefeningen staan in `index.html` in het blok `EX` (naam, herhalingen, `lo`/`hi` als range, `load` voor wat er gelogd wordt, startgewicht `kg0`, aanwijzing en de tip om zwaarder te gaan). De volgorde van de supersets per training staat in `PLAN`.
+
+## Logboek
+
+Bij elke set vul je herhalingen en gewicht in; de app vult voor wat je de vorige keer deed. Haal je in alle sets de bovenkant van de range, dan zegt de app dat je zwaarder kunt. Het logboek staat in de browseropslag van je telefoon: maak via Logboek → Exporteren af en toe een back-up.

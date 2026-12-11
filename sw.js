@@ -1,6 +1,6 @@
 // Service worker: bewaart de app op je telefoon zodat hij offline werkt.
 // Verhoog het versienummer bij elke wijziging, dan haalt de app de nieuwe versie op.
-const VERSION = 'trainingsapp-v4';
+const VERSION = 'trainingsapp-v5';
 const FILES = [
   './',
   './index.html',
