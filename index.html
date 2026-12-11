@@ -259,6 +259,10 @@ button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
       far:[[70,98,56,124,13],[56,124,44,150,12],[116,72,104,96,11],[104,96,98,116,10]],
       body:[[118,70,70,98,22],[70,98,96,120,13],[96,120,98,150,12],[98,150,111,150,7]],work:[[118,72,98,58,11],[98,58,104,80,10]],head:[134,62],
       top:HD(104,84)+UP(152,118,80)}),
+    bentrow:fig({side:true,ghost:[[122,84,122,106],[122,106,122,126]],ghostExtra:DB(122,130,8,true),
+      far:[[72,90,82,120,13],[82,120,78,150,12]],
+      body:[[122,82,72,90,22],[72,90,80,120,13],[80,120,74,150,12],[74,150,87,150,7]],work:[[122,84,104,68,11],[104,68,108,92,10]],head:[139,80],
+      top:HD(108,96)+UP(152,124,84)}),
     reversefly:fig({side:true,ghost:[[122,84,122,106],[122,106,122,126]],ghostExtra:DB(122,130,7,true),
       far:[[72,90,82,120,13],[82,120,78,150,12]],
       body:[[122,82,72,90,22],[72,90,80,120,13],[80,120,74,150,12],[74,150,87,150,7]],work:[[122,84,126,62,11],[126,62,128,42,10]],head:[139,80],
@@ -294,14 +298,14 @@ button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
     chinup:{cat:'pull',tag:'Trekken',name:'Chin-ups',reps:'max − 1–2',lo:6,hi:12,load:'bw',cue:'Onderhandse greep · stop 1–2 herhalingen vóór falen',prog:PROG_PULL},
     pullslow:{cat:'pull',tag:'Trekken',name:'Pull-ups, 3 s zakken',art:'pullup',reps:'max − 1–2',lo:5,hi:10,load:'bw',cue:'Snel omhoog · in 3 tellen gecontroleerd zakken',prog:'Klem een dumbbell tussen je voeten'},
     dips:{cat:'push',tag:'Duwen',name:'Dips',reps:'6–12',lo:6,hi:12,load:'bw',cue:'Power tower · licht voorover leunen',prog:'Klem een dumbbell tussen je voeten'},
-    row:{cat:'pull',tag:'Trekken',name:'Dumbbell row',reps:'6–12 per arm',lo:6,hi:12,load:'db',kg0:12,cue:'Steun op het tafeltje · 1 s op · 1 s vast · 3 s neer',prog:'Tijd voor zwaarder: 1 kg erbij (zet eventueel alle schijven op één stang)'},
+    row:{cat:'pull',tag:'Trekken',name:'Dumbbell row',reps:'6–12 per arm',lo:6,hi:12,load:'db',kg0:12,cue:'Hand op stoel of verwarming · 1 s op · 1 s vast · 3 s neer',prog:'Tijd voor zwaarder: 1 kg erbij (zet eventueel alle schijven op één stang)'},
     press:{cat:'push',tag:'Duwen',name:'Shoulder press',reps:'6–12',lo:6,hi:12,load:'db',kg0:7.5,cue:'Staand of zittend · twee dumbbells',prog:PROG_DB},
     lateral:{cat:'iso',tag:'Schouders',name:'Lateral raises',reps:'10–20',lo:10,hi:20,load:'db',kg0:7.5,cue:'Vaste 7,5 kg · gecontroleerd',prog:'Zak in 3 s, of houd 1 s vast bovenin'},
     triceps:{cat:'iso',tag:'Armen',name:'Triceps boven je hoofd',reps:'10–20',lo:10,hi:20,load:'db',kg0:10,cue:'Eén zware dumbbell, beide handen',prog:PROG_DB},
     hammer:{cat:'iso',tag:'Armen',name:'Hammer curl',reps:'10–20',lo:10,hi:20,load:'db',kg0:7.5,cue:'Duimen omhoog',prog:PROG_DB},
     knee:{cat:'iso',tag:'Core',name:'Knee raises',reps:'10–20',lo:10,hi:20,load:'none',cue:'Op de dipgrepen · knieën naar je borst',prog:'Strek je benen half, of laat in 3 s zakken'},
     floorpress:{cat:'push',tag:'Duwen',name:'Floor press',reps:'6–12',lo:6,hi:12,load:'db',kg0:10,cue:'Op de vloer · ellebogen tikken de grond · kg per dumbbell',prog:'Zwaarder: 1 kg erbij; boven 2 × 15 kg met één arm en één zware dumbbell'},
-    onerow:{cat:'pull',tag:'Trekken',name:'Row staand, één arm',reps:'6–12 per arm',lo:6,hi:12,load:'db',kg0:12,cue:'Gespreide stand · vrije hand op je knie · rug recht',prog:PROG_DB},
+    bentrow:{cat:'pull',tag:'Trekken',name:'Bent-over row',reps:'6–12',lo:6,hi:12,load:'db',kg0:10,cue:'Onderhands · ellebogen naar je heupen · 2 s vast, langzaam zakken',prog:'Zwaarder: 1 kg erbij; op 2 × 15 kg: 3 s vast bovenin'},
     pushhigh:{cat:'push',tag:'Duwen',name:'Push-ups, voeten hoog',reps:'6–12',lo:6,hi:12,load:'none',cue:'Handen op de grepen · voeten op het blok',prog:'Zak in 3 s en houd 1 s stil onderin'},
     reversefly:{cat:'iso',tag:'Schouders',name:'Reverse fly',reps:'10–20',lo:10,hi:20,load:'db',kg0:7.5,cue:'Voorovergebogen · armen opzij · schouderbladen samen',prog:'Houd 1 s vast bovenin'},
     skull:{cat:'iso',tag:'Armen',name:'Triceps liggend',reps:'10–20',lo:10,hi:20,load:'db',kg0:7,cue:'Op de vloer · alleen je onderarmen bewegen',prog:PROG_DB},
@@ -310,7 +314,7 @@ button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
     pushdeep:{cat:'push',tag:'Duwen',name:'Push-ups, diep op de grepen',reps:'6–12',lo:6,hi:12,load:'none',cue:'Borst onder je handen zakken · voeten op de vloer',prog:'Zet je voeten op het blok'},
     arnold:{cat:'push',tag:'Duwen',name:'Arnold press',art:'press',reps:'6–12',lo:6,hi:12,load:'db',kg0:7.5,cue:'Handpalmen naar je toe, draaiend omhoog drukken',prog:PROG_DB},
     highrow:{cat:'pull',tag:'Trekken',name:'High row',reps:'10–20',lo:10,hi:20,load:'db',kg0:7.5,cue:'Wijde ellebogen, naar je gezicht',prog:PROG_DB},
-    kickback:{cat:'iso',tag:'Armen',name:'Triceps kickback',reps:'10–20',lo:10,hi:20,load:'db',kg0:5,cue:'Steun op het tafeltje · bovenarm stil langs je lijf',prog:PROG_DB},
+    kickback:{cat:'iso',tag:'Armen',name:'Triceps kickback',reps:'10–20',lo:10,hi:20,load:'db',kg0:5,cue:'Eén hand op een stoel · bovenarm stil langs je lijf',prog:PROG_DB},
     conccurl:{cat:'iso',tag:'Armen',name:'Concentration curl',reps:'10–20',lo:10,hi:20,load:'db',kg0:7.5,cue:'Zittend · elleboog tegen je binnenkant dij',prog:PROG_DB},
     legraise:{cat:'iso',tag:'Core',name:'Hanging leg raise',reps:'6–12',lo:6,hi:12,load:'none',cue:'Aan de stang · benen gestrekt omhoog, niet zwaaien',prog:'Laat in 3 s zakken'}
   };
@@ -318,7 +322,7 @@ button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
   var ORDER=['a','b','c'];
   var PLAN={
     a:{letter:'A',cat:'push',blocks:[['pullup','dips'],['row','press'],['lateral','triceps'],['hammer','knee']]},
-    b:{letter:'B',cat:'pull',blocks:[['chinup','floorpress'],['onerow','pushhigh'],['reversefly','skull'],['curl','plank']]},
+    b:{letter:'B',cat:'pull',blocks:[['chinup','floorpress'],['bentrow','pushhigh'],['reversefly','skull'],['curl','plank']]},
     c:{letter:'C',cat:'iso',blocks:[['pullslow','pushdeep'],['arnold','highrow'],['lateral','kickback'],['conccurl','legraise']]}
   };
   function buildSteps(key){
